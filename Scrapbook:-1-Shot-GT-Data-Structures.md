@@ -5,9 +5,9 @@
 **Consult the (upcoming) official documentation when I finally finish it**
 
 Suppose we have a stretch of track. Each section houses a one-shot GT signal.
-                 T
-    ---S----S----S----S
-       4    3    2    1
+                     
+        ---S----S----S----S
+           4    3    2    1
 
 We only need two types of beacons here.
 
