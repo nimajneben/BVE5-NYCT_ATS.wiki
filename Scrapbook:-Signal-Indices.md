@@ -17,6 +17,7 @@ Although the BVE5 documentation does not specify a limit to signal indices, assu
      | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
      32                          16                          0
 
+![Binary Index](https://i.imgur.com/HaW2Vn9.png)
 ![Binary Value Representation](https://i.imgur.com/6yKAvL0.png)
 
 
